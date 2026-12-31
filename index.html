@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0d0509" />
+  <meta name="description" content="Surat penuh cinta untuk Nurul Annisa Putri, menyambut tahun baru 2027 bersama." />
+  <title>Princess Akuu Nisaa ✦</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+
+  <!-- Swiper CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+  <!-- AOS CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+
+  <!-- GLightbox CSS (CDN) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css" />
+
+  <!-- Project CSS — ORDER MATTERS -->
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="./css/effects.css" />
+  <link rel="stylesheet" href="./css/animation.css" />
+  <link rel="stylesheet" href="./css/gallery.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+  <link rel="stylesheet" href="./css/alignment-fix.css" />
+  <link rel="stylesheet" href="./css/enhancements.css" />
+  <link rel="stylesheet" href="./css/ice-theme.css" />
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FLOATING HEARTS (ambient, fixed overlay)
+═══════════════════════════════════════════════════════════════ -->
+<div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     GLOBAL CINEMATIC BACKGROUND
+═══════════════════════════════════════════════════════════════ -->
+<div class="global-bg" aria-hidden="true">
+  <!-- Three.js 3D particle layer -->
+  <canvas class="three-canvas" id="threeCanvas"></canvas>
+  <canvas class="bg-canvas" id="bgCanvas"></canvas>
+  <div class="bg-aurora bg-aurora-1"></div>
+  <div class="bg-aurora bg-aurora-2"></div>
+  <div class="bg-aurora bg-aurora-3"></div>
+  <div class="bg-mesh"></div>
+  <div class="bg-noise"></div>
+  <div class="bg-orb bg-orb-a"></div>
+  <div class="bg-orb bg-orb-b"></div>
+  <div class="bg-orb bg-orb-c"></div>
+  <div class="bg-orb bg-orb-d"></div>
+  <div class="bg-fog"></div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     CINEMATIC INTRO SCREEN
+═══════════════════════════════════════════════════════════════ -->
+<div class="intro" id="intro" role="dialog" aria-label="Surat Tahun Baru">
+  <div class="intro-bg"></div>
+  <canvas class="intro-canvas" id="introCanvas"></canvas>
+  <div class="intro-aurora" aria-hidden="true"></div>
+  <div class="intro-content">
+    <div class="intro-logo" id="introLogo" aria-hidden="true">♡</div>
+    <div class="intro-lines">
+      <span class="intro-line-text" id="iLine1">A New Year Letter For You</span>
+      <div class="intro-line-large" aria-label="Happy New Year">Happy New Year</div>
+      <span class="intro-line-sub" id="iLine3">untuk Nurul, dengan segenap cinta</span>
+    </div>
+    <div class="intro-rule" id="introRule"></div>
+    <div class="intro-date-line" id="introDateLine"></div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════════
+     NAVBAR
+═══════════════════════════════════════════════════════════════ -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="nav-logo" href="#hero" aria-label="Home">
+      <span class="nav-brand-heart">♡</span>
+      <span class="nav-brand-name">Princess Akuu Nisaa</span>
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="nav-links" id="navLinks" role="list">
+      <li><a class="nav-link" href="#hero">Home</a></li>
+      <li><a class="nav-link" href="#gallery">Gallery</a></li>
+      <li><a class="nav-link" href="#reasons">Tentangmu</a></li>
+      <li><a class="nav-link" href="#message">Surat</a></li>
+      <li><a class="nav-link" href="#finale">Harapan</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-parallax-layer" aria-hidden="true">
+    <div class="hero-orb hero-orb-1"></div>
+    <div class="hero-orb hero-orb-2"></div>
+    <div class="hero-orb hero-orb-3"></div>
+    <div class="hero-streak hero-streak-1"></div>
+    <div class="hero-streak hero-streak-2"></div>
+    <div class="hero-streak hero-streak-3"></div>
+  </div>
+
+  <canvas class="hero-bokeh-canvas" id="heroBokeh" aria-hidden="true"></canvas>
+  <div class="hero-particles" id="heroParticles" aria-hidden="true"></div>
+  <div class="hero-vignette" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <p class="hero-eyebrow">✦ &nbsp; Menyambut lembaran baru &nbsp; ✦</p>
+
+    <div class="hero-title-wrap">
+      <span class="hero-script">Happy</span>
+      <div class="hero-title-rule" aria-hidden="true"></div>
+      <span class="hero-serif">New Year</span>
+      <span class="hero-name">NURUL ANNISA PUTRI</span>
+    </div>
+
+    <div class="hero-ornament" aria-hidden="true">
+      <div class="hero-orn-line"></div>
+      <span class="hero-orn-diamond">✦</span>
+      <div class="hero-orn-line"></div>
+    </div>
+
+    <p class="hero-date" id="heroDate"></p>
+    <p class="hero-tagline">Semoga tahun baru membawa kita semakin dekat</p>
+
+    <div class="hero-cta-wrap">
+      <a href="#gallery" class="btn-luxury" data-magnetic aria-label="Explore gallery">
+        <span class="btn-glow"></span>
+        <span class="btn-shine"></span>
+        <span class="btn-text">Explore ✦</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-divider" aria-hidden="true">
+    <div class="divider-line"></div>
+    <span class="divider-diamond">✦</span>
+    <div class="divider-line"></div>
+  </div>
+
+  <div class="hero-scroll-indicator" aria-hidden="true">
+    <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    <span>scroll</span>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     GALLERY
+═══════════════════════════════════════════════════════════════ -->
+<section class="gallery-section" id="gallery">
+  <div class="section-header" data-aos="fade-up">
+    <p class="section-pre">Lima momen, satu orang istimewa</p>
+    <h2 class="section-title">Tentang Kamu, Selalu</h2>
+    <p class="section-sub">Di setiap foto, ada alasan baru untuk bersyukur telah mengenalmu.</p>
+  </div>
+
+  <div class="gallery-swiper-wrap">
+    <!-- Arrows must be OUTSIDE #gallerySwiper for correct positioning -->
+    <button class="gallery-prev" aria-label="Previous slide">&#8592;</button>
+    <button class="gallery-next" aria-label="Next slide">&#8594;</button>
+
+    <div id="gallerySwiper" class="swiper">
+      <div class="swiper-wrapper">
+        <!-- Slides injected by script.js -->
+      </div>
+    </div>
+
+    <div class="gallery-pagination swiper-pagination"></div>
+  </div>
+
+  <div class="gallery-hint" aria-hidden="true">
+    <div class="gallery-hint-line"></div>
+    <p>Swipe to explore</p>
+    <div class="gallery-hint-line"></div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     REASONS
+═══════════════════════════════════════════════════════════════ -->
+<section class="reasons-section" id="reasons">
+  <div class="reasons-bg-glow" aria-hidden="true"></div>
+
+  <div class="section-header" data-aos="fade-up">
+    <p class="section-pre">Hal-hal yang selalu ingin kuingat</p>
+    <h2 class="section-title">Alasan Aku Memilihmu</h2>
+    <p class="section-sub">Bukan karena kamu sempurna, tetapi karena kamu adalah kamu.</p>
+  </div>
+
+  <div class="reasons-grid">
+    <article class="reason-card tilt-card" data-aos="fade-up" data-aos-delay="0">
+      <p class="reason-number">01</p>
+      <span class="reason-icon">✨</span>
+      <h3 class="reason-title">Kehadiranmu</h3>
+      <p class="reason-text">Dari sekian banyak orang, kamulah yang membuat hari-hariku terasa lebih berarti.</p>
+      <div class="reason-glow"></div>
+    </article>
+
+    <article class="reason-card tilt-card" data-aos="fade-up" data-aos-delay="80">
+      <p class="reason-number">02</p>
+      <span class="reason-icon">♡</span>
+      <h3 class="reason-title">Caramu Tertawa</h3>
+      <p class="reason-text">Tawa sederhana yang kita bagi selalu menjadi cerita kecil yang ingin kuingat.</p>
+      <div class="reason-glow"></div>
+    </article>
+
+    <article class="reason-card tilt-card" data-aos="fade-up" data-aos-delay="160">
+      <p class="reason-number">03</p>
+      <span class="reason-icon">🌷</span>
+      <h3 class="reason-title">Hatimu</h3>
+      <p class="reason-text">Aku ingin mengenal dan menerima semua bagian dirimu, lengkap dengan cerita dan prosesmu.</p>
+      <div class="reason-glow"></div>
+    </article>
+
+    <article class="reason-card tilt-card" data-aos="fade-up" data-aos-delay="240">
+      <p class="reason-number">04</p>
+      <span class="reason-icon">🤍</span>
+      <h3 class="reason-title">Kamu Tak Harus Selalu Kuat</h3>
+      <p class="reason-text">Saat lelah atau sedih, kamu boleh menjadi dirimu sendiri dan bercerita tanpa takut dihakimi.</p>
+      <div class="reason-glow"></div>
+    </article>
+
+    <article class="reason-card tilt-card" data-aos="fade-up" data-aos-delay="320">
+      <p class="reason-number">05</p>
+      <span class="reason-icon">🫶</span>
+      <h3 class="reason-title">Kita yang Terus Belajar</h3>
+      <p class="reason-text">Hubungan berarti bukan tanpa masalah, tetapi selalu mau memahami dan memperbaiki bersama.</p>
+      <div class="reason-glow"></div>
+    </article>
+
+    <article class="reason-card tilt-card" data-aos="fade-up" data-aos-delay="400">
+      <p class="reason-number">06</p>
+      <span class="reason-icon">🌟</span>
+      <h3 class="reason-title">Masa Depan Kita</h3>
+      <p class="reason-text">Aku ingin terus mengumpulkan cerita sederhana, mendukung impianmu, dan tumbuh bersamamu.</p>
+      <div class="reason-glow"></div>
+    </article>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     MESSAGE
+═══════════════════════════════════════════════════════════════ -->
+<section class="message-section" id="message">
+  <div class="message-bg-orb msg-orb-1" aria-hidden="true"></div>
+  <div class="message-bg-orb msg-orb-2" aria-hidden="true"></div>
+
+  <div class="message-container">
+    <div class="section-header" data-aos="fade-up">
+      <p class="section-pre">Untuk menyambut tahun yang baru</p>
+      <h2 class="section-title">Surat Kecil Untukmu</h2>
+    </div>
+
+    <div class="message-card tilt-card">
+
+      <!-- ✏️ EDITABLE LETTER — edit your personal message below -->
+      <div class="message-letter">
+        <span class="message-letter-label">✦ &nbsp; untuk Nurul Annisa Putri &nbsp; ✦</span>
+
+        <div class="message-text">
+          <!--
+            ══════════════════════════════════════════════
+            ✏️  TULIS PESANMU DI SINI
+            Setiap <p class="message-para"> = satu paragraf.
+            Gunakan <span class="message-highlight">teks</span>
+            untuk kalimat yang ingin kamu tonjolkan.
+            ══════════════════════════════════════════════
+          -->
+
+          <p class="message-para">Sayanggg, sebelumnya aku mau kamu tahu satu hal, aku benar-benar bersyukur karena semesta pernah mempertemukan aku sama kamu. Dari sekian banyak orang yang bisa hadir dalam hidup aku, ternyata kamu adalah salah satu orang yang berhasil membuat hari-hari aku terasa lebih berarti. Mungkin buat orang lain kamu hanya seseorang biasa, tapi buat aku, kamu adalah seseorang yang kehadirannya punya tempat tersendiri yang nggak bisa digantikan begitu saja oleh siapa pun.</p>
+
+          <p class="message-para">Aku nggak tahu harus mulai dari mana untuk menjelaskan seberapa berartinya kamu buat aku. Terkadang aku sendiri bingung bagaimana cara menunjukkan semua rasa sayang yang aku punya. Aku sadar kalau kata-kata manis aja nggak cukup untuk membuktikan seberapa besar perasaan aku ke kamu. Karena menurut aku, mencintai seseorang bukan cuma tentang mengucapkan aku sayang kamu setiap hari, tetapi juga tentang bagaimana kita memperlakukan seseorang, bagaimana kita menghargai perasaannya, bagaimana kita tetap memilihnya bahkan ketika keadaan sedang nggak baik-baik saja.</p>
+
+          <p class="message-para">Aku tahu aku bukan orang yang sempurna. Ada banyak hal dari diri aku yang mungkin masih harus diperbaiki. Mungkin ada perkataan aku yang tanpa sadar menyakiti hati kamu, ada sikap aku yang terkadang membuat kamu merasa kurang dihargai, atau ada waktu ketika aku terlalu sibuk dengan pikiranku sendiri sampai lupa memperhatikan perasaan kamu. Untuk semua itu, aku minta maaf ya, sayang. Aku nggak pernah berniat membuat kamu merasa bahwa kamu nggak penting buat aku. Justru karena kamu begitu berarti, aku ingin belajar menjadi seseorang yang lebih baik dalam mencintai kamu.</p>
+
+          <p class="message-para">Aku juga mau kamu tahu kalau kamu nggak harus selalu terlihat kuat di depan aku. Kamu nggak harus selalu menjadi orang yang ceria, nggak harus selalu mengatakan bahwa semuanya baik-baik saja, dan nggak perlu menyembunyikan kesedihan hanya karena takut merepotkan aku. Kalau kamu lelah, istirahatlah. Kalau kamu sedih, ceritakanlah. Kalau kamu punya banyak hal yang ingin dikeluhkan, aku mau mendengarkannya. Aku ingin kamu merasa bahwa dalam hubungan ini, kamu juga punya tempat untuk menjadi diri sendiri tanpa takut dihakimi.</p>
+
+          <p class="message-para">Aku nggak mau hubungan kita hanya indah ketika semuanya berjalan sesuai keinginan. Aku ingin kita juga bisa saling menggenggam ketika keadaan sedang sulit. Aku ingin ketika ada masalah, kita nggak sibuk mencari siapa yang paling salah, tetapi berusaha mencari bagaimana caranya supaya kita bisa memperbaiki semuanya bersama-sama. Karena bagiku, hubungan yang berarti bukan hubungan yang nggak pernah bertengkar, melainkan hubungan yang dua orang di dalamnya masih mau belajar memahami dan nggak mudah menyerah satu sama lain.</p>
+
+          <p class="message-para">Sayang, kalau suatu hari nanti kamu merasa kurang dicintai, tolong ingat kembali bahwa ada seseorang di sini yang begitu menghargai kehadiran kamu. Kalau suatu hari kamu merasa nggak cukup baik, ingat bahwa aku nggak pernah meminta kamu menjadi sempurna. Aku ingin mengenal semua bagian dari diri kamu, bahkan bagian yang mungkin selama ini kamu sembunyikan karena takut nggak diterima. Aku ingin mencintai kamu bukan hanya ketika kamu sedang bahagia dan menyenangkan, tetapi juga ketika kamu sedang berada di titik terendah dalam hidup kamu.</p>
+
+          <p class="message-para">Aku nggak bisa menjanjikan bahwa setiap hari kita akan selalu bahagia. Aku juga nggak bisa menjanjikan bahwa aku nggak akan pernah melakukan kesalahan. Tapi aku ingin berjanji bahwa selama kita masih sama-sama ingin memperjuangkan hubungan ini, aku nggak akan menganggap perasaan kamu sebagai sesuatu yang sepele. Aku ingin terus belajar mendengarkan kamu, memahami kamu, menghargai usaha kamu, dan nggak membiarkan ego menjadi alasan kita saling menyakiti.</p>
+
+          <p class="message-para">Terima kasih sudah menjadi bagian dari perjalanan hidup aku. Terima kasih untuk setiap perhatian kecil, setiap waktu yang kamu luangkan, setiap cerita yang kamu bagikan, setiap tawa yang pernah kita ciptakan, bahkan untuk hal-hal sederhana yang mungkin nggak pernah kamu sadari ternyata begitu aku ingat. Mungkin aku nggak selalu mengatakannya, tetapi aku menghargai semuanya. Aku menghargai kamu, bukan hanya apa yang bisa kamu berikan kepada aku.</p>
+
+          <p class="message-para">Dan satu hal lagi yang ingin aku sampaikan, aku harap kamu nggak pernah merasa harus bersaing dengan siapa pun untuk mendapatkan kasih sayang aku. Aku nggak ingin kamu mempertanyakan nilai diri kamu hanya karena kekurangan aku dalam menunjukkan perasaan. Kamu pantas mendapatkan cinta yang tenang, komunikasi yang baik, perhatian yang tulus, dan seseorang yang nggak membuat kamu terus-menerus menebak apakah kamu masih berarti atau tidak.</p>
+
+          <p class="message-para">Aku ingin kita punya banyak cerita di masa depan. Ingin melewati hari-hari sederhana bersama kamu, tertawa karena hal-hal nggak penting, saling bercerita tentang hari yang melelahkan, saling mendukung impian masing-masing, dan melihat bagaimana kita tumbuh menjadi pribadi yang lebih baik. Aku ingin suatu hari nanti kita bisa melihat kembali perjalanan yang pernah kita lewati dan berkata bahwa ternyata semua usaha, kesabaran, dan perjuangan kita nggak sia-sia.</p>
+
+          <p class="message-para">Jadi, jangan pernah meragukan bahwa kehadiran kamu berarti buat aku, ya? Aku mungkin nggak selalu pandai merangkai kata, tetapi perasaan aku untuk kamu bukan sesuatu yang main-main. Aku nggak ingin hanya menjadi seseorang yang hadir ketika kamu sedang senang. Aku ingin menjadi seseorang yang juga tetap ada ketika kamu membutuhkan dukungan.</p>
+
+          <p class="message-para">Aku sayang kamu, bukan karena kamu selalu bisa membuat aku bahagia, tetapi karena aku menghargai kamu sebagai manusia dengan segala cerita, kekurangan, kelebihan, dan proses hidup yang kamu punya. Semoga kita selalu diberikan kesempatan untuk saling mengenal lebih dalam, saling memaafkan, saling memperbaiki diri, dan terus menemukan alasan untuk memilih satu sama lain.</p>
+
+          <p class="message-para">Please stay, bukan karena kamu harus bertahan dalam keadaan apa pun, tetapi karena aku berharap kita selalu punya kemauan untuk memperjuangkan sesuatu yang sama-sama kita anggap berharga. Aku ingin kita menjadi dua orang yang bukan hanya saling mencintai, tetapi juga saling menjaga.</p>
+
+          <p class="message-para">Terakhir, terima kasih karena sudah menjadi kamu. Jangan terlalu keras sama diri sendiri, jangan lupa bahagia, jangan lupa jaga kesehatan, dan jangan pernah merasa sendirian menghadapi dunia ini. Aku mungkin nggak bisa menyelesaikan semua masalah kamu, tapi aku ingin kamu tahu bahwa kamu nggak harus menghadapi semuanya sendirian.</p>
+
+          <p class="message-para">I love you, more than these words could ever explain. Semoga kali ini, besok, dan seterusnya, kita masih menjadi dua orang yang saling menemukan rumah di satu sama lain. ❤️</p>
+        </div>
+
+        <div class="message-signature">
+          <span class="message-signature-name">Selalu menyayangimu</span>
+          <span class="message-signature-sub">✦ &nbsp; dengan segenap cinta &nbsp; ✦</span>
+        </div>
+      </div>
+      <!-- ✏️ END EDITABLE LETTER -->
+
+      <!-- Closing -->
+      <div class="message-final">
+        <div class="message-final-rule">
+          <div class="divider-line"></div>
+          <span class="divider-diamond">✦</span>
+          <div class="divider-line"></div>
+        </div>
+        <p class="message-final-text">Di Tahun Baru Ini, Tetap Kita</p>
+        <p class="message-final-sub">Semoga kita terus saling memilih, saling menjaga, dan saling menemukan rumah.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FINALE
+═══════════════════════════════════════════════════════════════ -->
+<section class="finale-section" id="finale">
+  <canvas class="finale-canvas" id="finaleCanvas" aria-hidden="true"></canvas>
+  <div class="finale-glow-ring" aria-hidden="true"></div>
+  <div class="finale-hearts" id="finaleHearts" aria-hidden="true"></div>
+
+  <div class="finale-content">
+    <span class="finale-icon" aria-hidden="true">♡</span>
+    <p class="finale-pre">✦ &nbsp; lembaran baru, cerita kita &nbsp; ✦</p>
+    <h2 class="finale-title">Happy <em>New Year</em></h2>
+
+    <div class="finale-divider" aria-hidden="true">
+      <div class="divider-line"></div>
+      <span class="divider-diamond">✦</span>
+      <div class="divider-line"></div>
+    </div>
+
+    <p class="finale-quote">"Semoga kita selalu menjadi rumah untuk satu sama lain."</p>
+    <p class="finale-wish">Untuk semua cerita indah yang akan kita tulis bersama di tahun 2027. ❤️</p>
+
+    <button class="confetti-btn" id="confettiBtn" aria-label="Celebrate with confetti">
+      <span class="confetti-btn-glow"></span>
+      <span class="confetti-btn-text">✦ Rayakan 2027 ✦</span>
+    </button>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-particles" id="footerParticles" aria-hidden="true"></div>
+  <div class="footer-divider" aria-hidden="true">
+    <div class="divider-line"></div>
+    <span class="divider-diamond">✦</span>
+    <div class="divider-line"></div>
+  </div>
+  <div class="footer-content">
+    <div class="footer-diamond" aria-hidden="true">♡</div>
+    <h3 class="footer-title">Untuk Nurul Annisa Putri</h3>
+    <p class="footer-sub">Terima kasih sudah menjadi bagian terindah dalam hidupku</p>
+    <p class="footer-quote">"Kamu adalah rumah yang selalu ingin kutemukan."</p>
+    <p class="footer-copy">Happy New Year 2027 &nbsp;✦&nbsp; Dengan segenap cinta</p>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════════
+     SCRIPTS
+     FIX: Only load ONE script file (script.js).
+     core.js / navbar.js / animation.js / slider.js dihapus dari
+     load list karena semua fungsinya sudah ada di script.js.
+     Loading keduanya = double GSAP registration + fungsi konflik.
+═══════════════════════════════════════════════════════════════ -->
+<!-- GSAP + Plugins -->
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/TextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/CustomEase.min.js"></script>
+
+<!-- Lenis smooth scroll -->
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+
+<!-- AOS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+<!-- Swiper -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Three.js -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+
+<!-- canvas-confetti -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+<!-- GLightbox -->
+<script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+
+<!-- Project JS — single orchestrator file -->
+<script src="./js/script.js"></script>
+<!-- Enhancement JS -->
+<script src="./js/enhancements.js"></script>
+</body>
+</html>
