@@ -365,9 +365,7 @@ function initIntro() {
   document.body.classList.add('intro-active');
 
   if (dateLine) {
-    dateLine.textContent = new Date().toLocaleDateString('en-US', {
-      year: 'numeric', month: 'long', day: 'numeric',
-    });
+    dateLine.textContent = 'Menyambut lembaran baru · 2027';
   }
 
   const stopStars = initIntroCanvas();

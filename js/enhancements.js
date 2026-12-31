@@ -161,14 +161,14 @@ function initThreeBackground() {
 
 
 /* ============================================================
-   CANVAS-CONFETTI — Elegant birthday burst
+   CANVAS-CONFETTI — New Year celebration
    Triggered on page load (gentle) + confetti button (full burst)
 ============================================================ */
 function initConfetti() {
   if (typeof confetti === 'undefined') return;
 
-  /* Palette matches the site's rose/gold/purple scheme */
-  const colors = ['#f48fb1', '#fce4ec', '#e8a0c0', '#f8bbd9', '#ff80ab', '#fff0f5'];
+  /* Champagne gold and rose for the New Year celebration */
+  const colors = ['#f8bbd9', '#fff0f5', '#f5c76e', '#ffe6a7', '#f48fb1', '#ffffff'];
 
   /* --- Page-load: soft gentle shower after intro fades --- */
   function gentleShower() {
@@ -224,7 +224,7 @@ function initConfetti() {
         particleCount: 60,
         spread:        60,
         origin:        { y: 0.6 },
-        colors:        ['#f48fb1', '#fce4ec', '#fff0f5'],
+        colors:        ['#f8bbd9', '#ffe6a7', '#fff0f5'],
         shapes:        ['circle'],
         scalar:        1.4,
         gravity:       0.5,
@@ -239,7 +239,7 @@ function initConfetti() {
         angle:         90,
         spread:        200,
         origin:        { x: 0.5, y: 0 },
-        colors:        ['#f8bbd9', '#fff0f5', '#fce4ec'],
+        colors:        ['#f5c76e', '#ffe6a7', '#fff0f5'],
         shapes:        ['square'],
         scalar:        0.7,
         gravity:       1.2,
