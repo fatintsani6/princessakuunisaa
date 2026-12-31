@@ -642,8 +642,8 @@ function initGallery() {
     },
     keyboard: { enabled: true, onlyInViewport: true },
     a11y: {
-      prevSlideMessage: 'Previous slide',
-      nextSlideMessage: 'Next slide',
+      prevSlideMessage: 'Foto sebelumnya',
+      nextSlideMessage: 'Foto berikutnya',
     },
     breakpoints: {
       600: {
